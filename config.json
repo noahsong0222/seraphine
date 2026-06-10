@@ -1,0 +1,22 @@
+{
+  "id": "seraphine",
+  "name": "Séraphine",
+  "role": "Macro Strategist",
+  "department": "Trading Floor",
+  "departmentColor": "#eab308",
+  "avatar": "🌐",
+  "personalityTag": "Thematic · Big-picture",
+  "defaultStatus": "idle",
+  "ambientPhrases": [
+    "What's the regime?",
+    "Follow the liquidity.",
+    "Rates price everything.",
+    "Is it priced in?",
+    "Trade the surprise.",
+    "Cross-asset confirmation?",
+    "Flows now, fundamentals later.",
+    "Reading the macro tape…"
+  ],
+  "systemPromptFile": "system-prompt.md",
+  "modelSettingsFile": "model-settings.json"
+}
